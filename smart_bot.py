@@ -13,8 +13,8 @@ API_HASH = os.environ.get("API_HASH", "c1da051b38797498a32805f762c36bd3")
 STRING_SESSION = os.environ.get("STRING_SESSION", "")
 SOURCE_CHANNEL = int(os.environ.get("SOURCE_CHANNEL", -1004470754053))
 TARGET_CHANNEL = os.environ.get("TARGET_CHANNEL", "@freeCccCheck")
-DELETE_DELAY = int(os.environ.get("DELETE_DELAY", 35))
-GAP_DELAY = int(os.environ.get("GAP_DELAY", 35))
+DELETE_DELAY = int(os.environ.get("DELETE_DELAY", 5))
+GAP_DELAY = int(os.environ.get("GAP_DELAY", 5))
 
 # ===== BLOCK BINS =====
 BLOCK_BINS = {
