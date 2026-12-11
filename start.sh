@@ -1,2 +1,2 @@
 #!/bin/bash
-python3 smart_bot.py
+python3 payment_bot.py
