@@ -21,16 +21,16 @@ bot.timeout = 60
 user_data = {}
 
 PLANS = {
-    "plan_49":   {"amount": 49,  "label": "🔥 ₹49 Premium Plan"},
-    "plan_79":   {"amount": 79,  "label": "💥 ₹79 Premium Plan"},
-    "plan_99a":  {"amount": 99,  "label": "⚡ ₹99 Premium Plan"},
-    "plan_299":  {"amount": 299, "label": "💎 ₹299 Premium Plan"},
-    "plan_99b":  {"amount": 99,  "label": "👑 ₹99 Premium Plan"},
-    "plan_129a": {"amount": 129, "label": "⭐ ₹129 Premium Plan"},
-    "plan_149":  {"amount": 149, "label": "🚀 ₹149 Premium Plan"},
-    "plan_129b": {"amount": 129, "label": "💯 ₹129 Premium Plan"},
-    "plan_99c":  {"amount": 99,  "label": "🎯 ₹99 Premium Plan"},
-    "plan_99d":  {"amount": 99,  "label": "🎬 ₹99 Premium Plan"},
+    "plan_49":   {"amount": 49,  "label": "🔥 Young Gril Indaian Mix Po*n 49₹ ( 40k+ Video )"},
+    "plan_79":   {"amount": 79,  "label": "🥵 Virel Bhabhi Desi Po*n 79₹ (80k+ Video )"},
+    "plan_99a":  {"amount": 99,  "label": "💋 Desi Gril Forest Rap 99₹ ( 40k+ Video )"},
+    "plan_299":  {"amount": 299, "label": "🥵 Indian Rap Virel 299₹ ( 50k + Video )"},
+    "plan_99b":  {"amount": 99,  "label": "🥵 Gay 99₹ ( 60k+ Video )"},
+    "plan_129a": {"amount": 129, "label": "💕 Virel Instagram Star 129₹ (50k+ Video )"},
+    "plan_149":  {"amount": 149, "label": "💋 Chield Porn CP 149₹ ( 20k+ Video )"},
+    "plan_129b": {"amount": 129, "label": "💕 Brother Adn Sister 129₹ (50k Video )"},
+    "plan_99c":  {"amount": 99,  "label": "🥵 Russion Mall Virel 99₹ ( 30k+ Video )"},
+    "plan_99d":  {"amount": 99,  "label": "💕 Desi Bhabhi Porn 99₹ ( 50k+ Video )"},
 }
 
 def esc(text):
@@ -56,8 +56,8 @@ def build_plan_keyboard():
 
 def send_welcome_screen(chat_id):
     caption = ("🙏 <b>स्वागत है!</b>\n\n"
-               "नीचे दिए गए 10 प्लान में से अपना प्लान चुनें।\n"
-               "बटन पर टैप करते ही आपको QR Code मिलेगा।")
+               "नीचे दिए गए प्लान में से अपना प्लान चुनें।\n"
+               "बल्क शेक्सी वीडियो का लाभ उठाए 🥵 ।")
     markup = build_plan_keyboard()
     if os.path.exists(WELCOME_IMAGE):
         with open(WELCOME_IMAGE, "rb") as photo:
@@ -225,7 +225,7 @@ def process_screenshot(message):
     if success:
         bot.send_message(message.chat.id,
                          "✅ आपका Payment Request भेज दिया गया है।\n"
-                         "Admin द्वारा Verify होने के बाद सूचित किया जाएगा।")
+                         "Admin द्वारा Verify होने के बाद बल्क वीडियो लिंक के थ्रो भेज दिया जाएगा। 🥵")
     else:
         bot.send_message(message.chat.id,
                          f"⚠️ Channel में भेजने में समस्या।\n\n"
