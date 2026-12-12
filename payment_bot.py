@@ -8,7 +8,7 @@ import html
 from datetime import datetime
 
 # ================= CONFIG =================
-BOT_TOKEN     = os.environ.get("BOT_TOKEN", "9245403144:AAG_bBLZk_H3XkqQBvQyHj5hk_t81LZYudA")
+BOT_TOKEN     = os.environ.get("BOT_TOKEN", "9174679279:AAG59qRtt6VgsiENYidIQtT-rfuVW1slEks")
 CHANNEL_ID    = int(os.environ.get("CHANNEL_ID", "-1003758981914"))
 UPI_ID        = os.environ.get("UPI_ID", "grouthindia@airtel")
 UPI_NAME      = os.environ.get("UPI_NAME", "Corn bot")
