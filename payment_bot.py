@@ -23,14 +23,14 @@ user_data = {}
 PLANS = {
     "plan_49":   {"amount": 49,  "label": "🔥 Young Gril Indaian Mix Po*n 49₹ ( 40k+ Video )"},
     "plan_79":   {"amount": 79,  "label": "🥵 Virel Bhabhi Desi Po*n 79₹ (80k+ Video )"},
-    "plan_99a":  {"amount": 99,  "label": "💋 Desi Gril Forest Rap 99₹ ( 40k+ Video )"},
-    "plan_299":  {"amount": 299, "label": "🥵 Indian Rap Virel 299₹ ( 50k + Video )"},
+    "plan_99a":  {"amount": 99,  "label": "💋 Desi Gril Forest R#p 99₹ ( 40k+ Video )"},
+    "plan_299":  {"amount": 299, "label": "🥵 Indian R#p Virel 299₹ ( 50k + Video )"},
     "plan_99b":  {"amount": 99,  "label": "🥵 Gay 99₹ ( 60k+ Video )"},
     "plan_129a": {"amount": 129, "label": "💕 Virel Instagram Star 129₹ (50k+ Video )"},
-    "plan_149":  {"amount": 149, "label": "💋 Chield Porn CP 149₹ ( 20k+ Video )"},
-    "plan_129b": {"amount": 129, "label": "💕 Brother Adn Sister 129₹ (50k Video )"},
+    "plan_149":  {"amount": 149, "label": "💋 Chield Po*n CP 149₹ ( 20k+ Video )"},
+    "plan_129b": {"amount": 129, "label": "💕 Brother And Sister 129₹ (50k Video )"},
     "plan_99c":  {"amount": 99,  "label": "🥵 Russion Mall Virel 99₹ ( 30k+ Video )"},
-    "plan_99d":  {"amount": 99,  "label": "💕 Desi Bhabhi Porn 99₹ ( 50k+ Video )"},
+    "plan_99d":  {"amount": 99,  "label": "💕 Desi Bhabhi Po*n 99₹ ( 50k+ Video )"},
 }
 
 def esc(text):
@@ -57,7 +57,7 @@ def build_plan_keyboard():
 def send_welcome_screen(chat_id):
     caption = ("🙏 <b>स्वागत है!</b>\n\n"
                "नीचे दिए गए प्लान में से अपना प्लान चुनें।\n"
-               "बल्क शेक्सी वीडियो का लाभ उठाए 🥵 ।")
+               "बल्क शे*क्सी* वीडियो का लाभ उठाए 🥵 ।")
     markup = build_plan_keyboard()
     if os.path.exists(WELCOME_IMAGE):
         with open(WELCOME_IMAGE, "rb") as photo:
